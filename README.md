@@ -1,2 +1,24 @@
-# The-Last-Checkpoint
-LAST CHECKPOINT is a cinematic sci-fi horror exploration game featuring mysterious checkpoint loops, environmental puzzles, survival encounters, and an abandoned research facility. Uncover hidden secrets, face the Warden, and venture beyond the facility into the unknown.
+# LAST CHECKPOINT
+
+A cinematic sci-fi horror experience.
+
+LAST CHECKPOINT is an atmospheric sci-fi horror exploration game featuring mysterious checkpoint loops, environmental puzzles, survival encounters and an abandoned research facility.
+
+## Features
+- Atmospheric sci-fi horror exploration
+- Mysterious checkpoint and reset mechanics
+- Environmental puzzles and code challenges
+- The Warden
+- Spaceflight and planetary exploration
+- Multiple endings
+
+## Technology
+- HTML
+- JavaScript
+- Three.js
+
+## Developer
+Created for the Harvest Game Jam.
+
+## Theme
+BOUNCE BACK
